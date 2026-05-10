@@ -1,0 +1,22 @@
+{
+  "name": "phdradar-web",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Aggregateur mondial des opportunites de PhD avec alertes hyper personnalisees.",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md,yaml,yml}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md,yaml,yml}\""
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "packageManager": "pnpm@11.0.8",
+  "devDependencies": {
+    "prettier": "^3.8.3",
+    "turbo": "^2.9.9"
+  }
+}

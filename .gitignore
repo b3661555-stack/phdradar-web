@@ -1,0 +1,45 @@
+# Node
+node_modules/
+.pnpm-store/
+.pnp.*
+
+# Next.js
+.next/
+out/
+.vercel/
+.open-next/
+
+# Turborepo
+.turbo/
+
+# Build artifacts
+dist/
+build/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# Env
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Supabase
+supabase/.temp/
+supabase/.branches/

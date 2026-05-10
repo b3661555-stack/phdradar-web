@@ -1,0 +1,23 @@
+app = "phdradar-scraper-euraxess"
+primary_region = "fra"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory_mb = 256
+
+[deploy]
+  strategy = "immediate"
+
+[processes]
+  scrape = "python -m euraxess --limit 1000"
+
+# Cron schedule: toutes les 6h (00:00, 06:00, 12:00, 18:00 UTC).
+# Cree manuellement avec:
+#   flyctl machine run . --schedule "0 */6 * * *" --restart no
+[env]
+  EURAXESS_MAX_PAGES = "50"
+  EURAXESS_PAGE_SIZE = "20"
